@@ -1,0 +1,24 @@
+
+    Members: Spencer Noseworthy & Kevin Green
+    Project: Sprint 1
+    Submission Date: June 20th, 2025
+
+We did a notes file instead of a word Doc for ease of use.
+Being able to read everything in VSCode is more advantageous compared to opening word (which takes forever to open for some reason.)
+
+Notes:
+Spencer did a lot of the Figma Design and CSS,
+Kevin did the majority of the JavaScript,
+Both of us did an even distribution of the HTML. 
+
+While Spencer focused on the main index page, with collaboration in the Menu page. Kevin put most of the work into the Order page.
+
+Extra Notes:
+
+Spencer:
+    Doing the CSS and Figma designs was a ton of fun, took a little bit of figuring out, but I think it came through in the end.    
+    We started using the Box model for the page, and by the time we had Index and Menu finished, we were too stubborn to change to Flex and just made it work.
+    
+    Kevin was a victim to my nitpicking on the CSS lol (my browser wouldn't go small enough for sub 600px media queries, so he was sharing his screen so I could fix the styling)
+
+

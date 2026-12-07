@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Names: Spencer Noseworthy & Kevin Green
+         Project: Sprint 1
+         Submission Date: June 20th, 2025
+    -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/index.css" />
+    <link rel="stylesheet" href="../styles/order.css" />
+    <title>Dark Mountain Café - Order</title>
+  </head>
+
+  <body>
+    <div class="orderBox">
+      <!-- This threw an error in the validator, but if the div is put in it's "correct" place, it pushes ALL the styles outside of the main box.-->
+      <div class="navBox">
+        <nav>
+          <div class="logoBox">
+            <img
+              src="../media/images/Logo.png"
+              width="100"
+              alt="Dark Mountain Logo"
+            />
+          </div>
+          <div class="linksBox">
+            <a href="index.html">&diam;&nbsp;Home&nbsp;&diam;</a>
+            <a href="menu.html">&diam;&nbsp;Menu&nbsp;&diam;</a>
+            <a href="order.html">&diam;&nbsp;Order&nbsp;&diam;</a>
+          </div>
+          <div class="bagBox">
+            <a href="order.html">
+              <img
+                src="../media/images/bag.png"
+                width="45"
+                height="45"
+                alt="Bag"
+              />
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <main>
+        <!--The ending div for orderBox was "supposed" to be here according to the validator.-->
+        <div id="checkoutBox" class="orderMain"></div>
+        <div class="notify" id="notify"></div>
+        <div class="custInfo">
+          <form id="custInfo">
+            <label for="custName">Full name: </label>
+            <input type="text" id="custName" name="custName" />
+
+            <label for="phoneNum">Phone number: </label>
+            <input type="text" id="phoneNum" />
+
+            <label for="reserveDate">Reservation Date (YYYY-MM-DD): </label>
+            <input type="text" id="reserveDate" />
+
+            <label for="reserveTime">Reservation Time: </label>
+            <select name="reserveTime" id="reserveTime">
+              <option value="7:00">7:00 am</option>
+              <option value="7:30">7:30 am</option>
+              <option value="8:00">8:00 am</option>
+              <option value="8:30">8:30 am</option>
+              <option value="9:00">9:00 am</option>
+              <option value="9:30">9:30 am</option>
+              <option value="10:00">10:00 am</option>
+              <option value="10:30">10:30 am</option>
+              <option value="11:00">11:00 am</option>
+              <option value="11:30">11:30 am</option>
+              <option value="12:00">12:00 pm</option>
+              <option value="1:00">1:00 pm</option>
+              <option value="1:30">1:30 pm</option>
+              <option value="2:00">2:00 pm</option>
+              <option value="2:30">2:30 pm</option>
+              <option value="3:00">3:00 pm</option>
+              <option value="3:30">3:30 pm</option>
+              <option value="4:00">4:00 pm</option>
+              <option value="4:30">4:30 pm</option>
+              <option value="5:00">5:00 pm</option>
+              <option value="5:30">5:30pm</option>
+            </select>
+
+            <button type="submit">Submit Reservation</button>
+          </form>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footerBox">
+          <div class="footerText">
+            <h3>Come visit us!</h3>
+            <p>
+              Location: 12 Ski Hill, Snowy Town, BC
+              <br />
+              Hours: Open All Week: 7 am - 6 pm
+              <br />
+              Contact: +1 (234) 567-8910
+            </p>
+            <a href="../pages/order.html">Top of page</a>
+          </div>
+          <div class="footerSocials">
+            <a href="https://www.facebook.com/" target="_blank"
+              ><img src="../media/images/Facebook.png" alt="Facebook link"
+            /></a>
+            <a href="https://x.com/i/flow/login?lang=en" target="_blank"
+              ><img src="../media/images/Twitter_x.png" alt="Twitter/X link"
+            /></a>
+            <a href="https://www.instagram.com/" target="_blank"
+              ><img src="../media/images/Instagram.png" alt="Instagram link"
+            /></a>
+            <a href="https://www.snapchat.com/" target="_blank"
+              ><img src="../media/images/Snapchat.png" alt="Snapchat link"
+            /></a>
+            <a href="https://www.youtube.com/" target="_blank"
+              ><img src="../media/images/YouTube.png" alt="YouTube link"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="../scripts/store.js"></script>
+    <script src="../scripts/order.js"></script>
+  </body>
+</html>

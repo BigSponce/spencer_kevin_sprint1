@@ -1,0 +1,636 @@
+/* smaller phones */
+
+@media only screen and (max-width: 599px) {
+  .orderBox {
+    width: 428px;
+    height: 1228px;
+    float: left;
+  }
+
+  .orderMain {
+    width: 400px;
+    height: 560px;
+    margin-top: 15px;
+    padding: 10px;
+    float: left;
+  }
+
+  .checkoutItem {
+    height: 155px;
+    width: 400px;
+  }
+
+  .itemPic {
+    width: 80px;
+  }
+
+  .itemPic img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .itemName {
+    padding-top: 5px;
+    margin-left: 15px;
+    width: 100px;
+  }
+
+  .itemPrice {
+    width: 110px;
+    padding-top: 15px;
+    margin-left: 15px;
+  }
+
+  .delete-btn {
+    margin-top: 25px;
+    width: 30px;
+    height: 25px;
+    margin-left: 40px;
+  }
+
+  .notify {
+    width: 328px;
+    margin-left: 45px;
+  }
+
+  .custInfo {
+    margin-top: 15px;
+    width: 410px;
+    height: 165px;
+    padding: 5px;
+  }
+
+  .custInfo input {
+    margin-bottom: 10px;
+    width: 150px;
+  }
+
+  .custInfo label {
+    margin-bottom: 15px;
+    width: 230px;
+  }
+
+  option,
+  select {
+    margin-left: 24px;
+    width: 155px;
+  }
+
+  .custInfo button {
+    margin-top: 10px;
+    width: 400px;
+    height: 25px;
+  }
+
+  .checkoutControls {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 390px;
+    height: 55px;
+    padding: 15px;
+    float: left;
+  }
+
+  .checkoutControls p {
+    width: 130px;
+    text-align: center;
+  }
+
+  .checkout {
+    margin: 15px;
+  }
+
+  .total {
+    margin: 15px;
+  }
+
+  .checkoutControls button {
+    width: 100px;
+    height: 25px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+}
+
+/* Larger phones */
+@media only screen and (min-width: 600px) {
+  .orderBox {
+    width: 558px;
+    height: 1228px;
+  }
+
+  .orderMain {
+    width: 530px;
+    height: 600px;
+    margin-top: 15px;
+    padding: 10px;
+  }
+
+  .checkoutItem {
+    height: 155px;
+    width: 528px;
+    margin-bottom: 5px;
+  }
+
+  .itemPic {
+    width: 100px;
+  }
+
+  .itemPic img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .itemName {
+    padding-top: 30px;
+    margin-left: 15px;
+    width: 160px;
+  }
+
+  .itemPrice {
+    width: 100px;
+    padding-top: 30px;
+    margin-left: 15px;
+  }
+
+  .delete-btn {
+    margin-top: 45px;
+    margin-left: 75px;
+    width: 40px;
+    height: 25px;
+  }
+
+  .notify {
+    width: 468px;
+    margin-left: 45px;
+  }
+
+  .custInfo {
+    margin-top: 15px;
+    width: 528px;
+    height: 160px;
+    padding: 15px;
+  }
+
+  .custInfo input {
+    margin-bottom: 10px;
+    width: 250px;
+  }
+
+  .custInfo label {
+    margin-bottom: 12px;
+    width: 260px;
+  }
+
+  option,
+  select {
+    margin-left: 11px;
+    width: 255px;
+  }
+
+  .custInfo button {
+    margin-top: 15px;
+    width: 528px;
+    height: 25px;
+  }
+
+  .checkoutControls {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 528px;
+    height: 55px;
+    padding: 15px;
+  }
+
+  .checkoutControls p {
+    width: 100px;
+    margin-left: 25px;
+  }
+
+  .checkout {
+    margin: 15px;
+  }
+
+  .total {
+    margin: 15px;
+  }
+
+  .checkoutControls button {
+    width: 140px;
+    height: 25px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+}
+
+/* medium devices (tablets) */
+@media only screen and (min-width: 748px) {
+  .orderBox {
+    width: 768px;
+    height: 1368px;
+  }
+
+  .orderMain {
+    width: 740px;
+    height: 900px;
+    margin-top: 15px;
+    padding: 10px;
+  }
+
+  .checkoutItem {
+    height: 155px;
+    width: 728px;
+    margin-bottom: 5px;
+  }
+
+  .itemPic {
+    width: 100px;
+  }
+
+  .itemPic img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .itemName {
+    padding-top: 30px;
+    margin-left: 15px;
+    width: 260px;
+  }
+
+  .itemPrice {
+    width: 175px;
+    padding-top: 30px;
+    margin-left: 15px;
+  }
+
+  .delete-btn {
+    margin-top: 45px;
+    margin-left: 75px;
+    width: 40px;
+    height: 25px;
+  }
+
+  .notify {
+    width: 668px;
+    margin-left: 45px;
+  }
+
+  .custInfo {
+    margin-top: 15px;
+    width: 728px;
+    height: 160px;
+    padding: 15px;
+  }
+
+  .custInfo input {
+    margin-bottom: 10px;
+    width: 450px;
+  }
+
+  .custInfo label {
+    margin-bottom: 12px;
+    width: 260px;
+  }
+
+  option,
+  select {
+    width: 455px;
+    margin-left: 11px;
+  }
+
+  .custInfo button {
+    margin-top: 15px;
+    width: 728px;
+    height: 25px;
+  }
+
+  .checkoutControls {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 728px;
+    height: 55px;
+    padding: 15px;
+  }
+
+  .checkoutControls p {
+    width: 100px;
+    margin-left: 25px;
+  }
+
+  .checkout {
+    margin: 15px;
+  }
+
+  .total {
+    margin: 15px;
+  }
+
+  .checkoutControls button {
+    width: 140px;
+    height: 25px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+}
+
+/* Large devices (desktops/laptops) */
+@media only screen and (min-width: 1200px) {
+  .orderBox {
+    width: 1000px;
+    height: 1428px;
+  }
+
+  .orderMain {
+    width: 910px;
+    height: 900px;
+    margin: 15px 20px 20px 26px;
+    padding: 15px;
+  }
+
+  .checkoutItem {
+    height: 135px;
+    width: 900px;
+    margin-bottom: 25px;
+  }
+
+  .itemPic {
+    width: 125px;
+  }
+
+  .itemPic img {
+    width: 125px;
+    height: 125px;
+  }
+
+  .itemName {
+    padding-top: 40px;
+    margin-left: 15px;
+    width: 400px;
+  }
+
+  .itemPrice {
+    width: 175px;
+    padding-top: 40px;
+    margin-left: 15px;
+  }
+
+  .delete-btn {
+    margin-top: 55px;
+    margin-left: 75px;
+    width: 40px;
+    height: 25px;
+  }
+
+  .notify {
+    width: 910px;
+    margin-left: 45px;
+  }
+
+  .custInfo {
+    width: 910px;
+    height: 160px;
+    margin: 15px 20px 20px 26px;
+    padding: 15px;
+  }
+
+  .custInfo input {
+    margin-bottom: 10px;
+    width: 650px;
+  }
+
+  .custInfo label {
+    width: 250px;
+    margin-bottom: 12px;
+  }
+
+  option,
+  select {
+    width: 655px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+  }
+
+  .custInfo button {
+    margin-top: 15px;
+    width: 910px;
+    height: 25px;
+  }
+
+  .checkoutControls {
+    width: 910px;
+    height: 55px;
+    margin: 15px 20px 20px 26px;
+    padding: 15px;
+  }
+
+  .checkoutControls p {
+    width: 100px;
+    margin-left: 25px;
+  }
+
+  .checkout {
+    margin: 15px;
+  }
+
+  .total {
+    margin: 15px;
+  }
+
+  .checkoutControls button {
+    width: 140px;
+    height: 25px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+}
+
+.orderBox {
+  /* The whole background for Order page.*/
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: auto;
+  background-image: url(../media/images/BEANS.png);
+  color: #f0cf90;
+}
+
+.orderMain {
+  /* Styling for the main of Order.*/
+  background-color: rgb(61, 49, 36, 0.65);
+  border-radius: 15px;
+  border: 2px solid #19140e;
+  float: left;
+  overflow-y: auto;
+}
+
+.checkoutItem {
+  /* Full item display in "checkout box" created by DOM*/
+  float: left;
+}
+
+.itemPic {
+  float: left;
+  border-radius: 15px;
+  border: 2px solid #19140e;
+}
+.itemPic img {
+  /* Re-doing styles to remain somewhat consistent with the menu page. */
+  float: left;
+  border-radius: 15px;
+}
+
+.itemName {
+  /* Spacing mostly */
+  float: left;
+}
+
+.itemPrice {
+  /* Pushing price toward the right */
+  float: left;
+}
+
+.delete-btn {
+  /* Styling for buttons, including transitions */
+  background-color: #f0cf90;
+  border-radius: 15px;
+  border: 2px solid #19140e;
+  color: #19140e;
+  transition-duration: 0.4s;
+}
+
+.delete-btn:hover {
+  /* Transitions part 2 */
+  background-color: #b27f58;
+  color: #19140e;
+}
+
+.hr {
+  /* To break up the items a little */
+  border: 1px solid #19140e;
+  color: #19140e;
+}
+
+.notify {
+  float: left;
+}
+
+.custInfo {
+  background-color: rgb(61, 49, 36, 0.65);
+  border-radius: 15px;
+  border: 2px solid #19140e;
+  float: left;
+}
+
+.custInfo input {
+  /* Styling for the inputs. */
+  float: right;
+  color: #19140e;
+  background-color: #f0cf90;
+}
+
+.custInfo label {
+  /* Styling for the inputs. */
+  float: left;
+}
+
+.custInfo button {
+  /* Styling for the customer info button. */
+  background-color: #f0cf90;
+  border-radius: 15px;
+  border: 2px solid #19140e;
+  color: #19140e;
+  transition-duration: 0.4s;
+}
+
+.custInfo button:hover {
+  /* hover stying */
+  background-color: #b27f58;
+  color: #19140e;
+}
+
+.checkoutControls {
+  /* full box at the bottom, with the checkout buttons */
+  background-color: rgb(61, 49, 36, 0.65);
+  border-radius: 15px;
+  border: 2px solid #19140e;
+
+  float: left;
+}
+
+.checkoutControls p {
+  /* Spacing for the price after clicking "get total"  */
+
+  float: left;
+}
+
+.checkout {
+  /* Checkout button to the right */
+  float: right;
+}
+
+.total {
+  /* Total button to the left */
+  float: left;
+}
+
+.checkoutControls button {
+  /* styling for the buttons */
+
+  background-color: #f0cf90;
+  border-radius: 15px;
+  border: 2px solid #19140e;
+  color: #19140e;
+  transition-duration: 0.4s;
+}
+
+.checkoutControls button:hover {
+  /* hover stying */
+  background-color: #b27f58;
+  color: #19140e;
+}
+
+::-webkit-scrollbar {
+  /* styling the scrollbar that appears when there's more than 6 items in the cart */
+  background: #19140e;
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f0cf90;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b27f58;
+}
+
+.success,
+.error {
+  color: white;
+}
+
+.success {
+  background-color: green;
+}
+
+.error {
+  background-color: red;
+}
+
+option,
+select {
+  color: #19140e;
+  background-color: #f0cf90;
+}
+
+option:hover,
+select:hover {
+  color: #19140e;
+  background-color: #b27f58;
+}

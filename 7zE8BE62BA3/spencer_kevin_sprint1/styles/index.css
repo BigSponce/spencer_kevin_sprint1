@@ -1,0 +1,461 @@
+@media only screen and (max-width: 599px) {
+  .mainBox {
+    width: 428px;
+    height: 1075px;
+  }
+
+  .navBox {
+    width: 428px;
+    height: 80px;
+  }
+
+  .logoBox {
+    padding-top: 10px;
+    height: 70px;
+    width: 88px;
+  }
+
+  .linksBox {
+    padding-top: 30px;
+    width: 259px;
+    height: 50px;
+  }
+
+  .linksbox a:visited,
+  .linksBox a:link {
+    margin-left: 5px;
+    margin-right: 5px;
+  }
+
+  .bagBox {
+    padding-top: 15px;
+    height: 65px;
+    width: 78px;
+  }
+
+  .nameBox {
+    width: 384px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .contentBox {
+    margin-top: 15px;
+    padding: 10px;
+    width: 364px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+  }
+
+  .byPic {
+    width: 359px;
+    text-align: center;
+  }
+
+  .cafePic {
+    width: 359px;
+  }
+
+  .reviewsBox {
+    width: 354px;
+    height: 200px;
+    padding: 15px;
+    margin: 0px 0px 20px 20px;
+  }
+
+  .footerBox {
+    width: 424px;
+    height: 180px;
+  }
+
+  .footerText {
+    width: 404px;
+    height: 180px;
+    padding-left: 20px;
+    text-align: center;
+  }
+
+  .footerSocials {
+    width: 404px;
+    height: 110px;
+    padding-left: 20px;
+    text-align: center;
+  }
+
+  .footerSocials img {
+    width: 40px;
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  .mainBox {
+    width: 558px;
+    height: 1075px;
+  }
+
+  .navBox {
+    width: 558px;
+    height: 80px;
+  }
+
+  .logoBox {
+    padding-top: 10px;
+    height: 70px;
+    width: 108px;
+  }
+
+  .linksBox {
+    padding-top: 30px;
+    width: 340px;
+    height: 50px;
+  }
+
+  .linksbox a:visited,
+  .linksBox a:link {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .bagBox {
+    padding-top: 15px;
+    height: 65px;
+    width: 108px;
+  }
+
+  .nameBox {
+    width: 513px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .contentBox {
+    margin-top: 15px;
+    padding: 10px;
+    width: 493px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+  }
+
+  .byPic {
+    width: 488px;
+    text-align: center;
+  }
+
+  .cafePic {
+    width: 488px;
+  }
+
+  .reviewsBox {
+    width: 480px;
+    height: 180px;
+    padding: 15px;
+    margin: 0px 0px 20px 20px;
+  }
+
+  .footerBox {
+    width: 558px;
+    height: 180px;
+  }
+
+  .footerText {
+    width: 250px;
+    height: 180px;
+    padding-left: 20px;
+  }
+
+  .footerSocials {
+    width: 256px;
+    height: 110px;
+    padding: 70px 0px 0px 30px;
+  }
+
+  .footerSocials img {
+    width: 40px;
+  }
+}
+
+@media only screen and (min-width: 748px) {
+  .mainBox {
+    width: 768px;
+    height: 875px;
+  }
+
+  .navBox {
+    width: 766px;
+    height: 80px;
+  }
+
+  .logoBox {
+    padding-top: 10px;
+    height: 70px;
+    width: 133px;
+  }
+
+  .linksBox {
+    padding-top: 30px;
+    width: 500px;
+    height: 50px;
+  }
+
+  .linksbox a:visited,
+  .linksBox a:link {
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+
+  .bagBox {
+    padding-top: 15px;
+    height: 65px;
+    width: 133px;
+  }
+
+  .nameBox {
+    width: 728px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .contentBox {
+    margin-top: 15px;
+    padding: 10px;
+    width: 708px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+  }
+
+  .byPic {
+    margin-left: 15px;
+    width: 338px;
+  }
+
+  .cafePic {
+    width: 350px;
+  }
+
+  .reviewsBox {
+    width: 500px;
+    height: 180px;
+    padding: 15px;
+    margin: 0px 0px 20px 113px;
+  }
+
+  .footerBox {
+    width: 768px;
+    height: 180px;
+  }
+
+  .footerText {
+    width: 450px;
+    height: 180px;
+    padding-left: 20px;
+  }
+
+  .footerSocials {
+    width: 266px;
+    height: 110px;
+    padding: 70px 15px 0px 15px;
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .mainBox {
+    width: 1000px;
+    height: 1075px;
+  }
+
+  .navBox {
+    width: 996px;
+    height: 80px;
+  }
+
+  .logoBox {
+    padding-top: 10px;
+    height: 70px;
+    width: 200px;
+  }
+
+  .linksBox {
+    padding-top: 30px;
+    width: 596px;
+    height: 50px;
+  }
+
+  .linksbox a:visited,
+  .linksBox a:link {
+    margin-left: 25px;
+    margin-right: 25px;
+  }
+
+  .bagBox {
+    padding-top: 15px;
+    height: 65px;
+    width: 200px;
+  }
+
+  .nameBox {
+    width: 960px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .contentBox {
+    margin-top: 15px;
+    padding: 10px;
+    width: 940px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+  }
+
+  .byPic {
+    padding-top: 45px;
+    margin-left: 15px;
+    width: 250px;
+  }
+
+  .cafePic {
+    width: 650px;
+  }
+
+  .reviewsBox {
+    width: 500px;
+    height: 180px;
+    padding: 15px;
+    margin: 0px 0px 20px 225px;
+  }
+
+  .footerBox {
+    width: 996px;
+    height: 180px;
+  }
+
+  .footerText {
+    width: 650px;
+    height: 180px;
+    padding-left: 20px;
+  }
+
+  .footerSocials {
+    width: 296px;
+    height: 110px;
+    padding: 70px 15px 0px 15px;
+  }
+}
+
+.mainBox {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: auto;
+  background-image: url(../media/images/BEANS.png);
+  color: #f0cf90;
+}
+
+body {
+  background-color: #19140e;
+}
+
+.navBox {
+  border: 2px solid #19140e;
+  margin-bottom: 15px;
+}
+
+.logoBox {
+  text-align: center;
+  float: left;
+  background-color: #3d3124;
+}
+
+.linksBox {
+  text-align: center;
+  float: left;
+  background-color: #3d3124;
+}
+
+.linksBox a:visited,
+.linksBox a:link {
+  text-decoration: none;
+  color: #f0cf90;
+}
+
+.linksBox a:hover {
+  text-decoration: none;
+  background-color: #b27f58;
+  color: #3d3124;
+  transition-duration: 0.4s;
+}
+
+.bagBox {
+  text-align: center;
+  float: left;
+  background-color: #3d3124;
+}
+
+.nameBox {
+  text-align: center;
+  background-color: rgb(61, 49, 36, 0.65);
+  /* Had to convert our hex code to RGB for the opacity on background only. */
+  border-radius: 15px;
+  border: 2px solid #19140e;
+}
+
+.contentBox {
+  background-color: rgb(61, 49, 36, 0.65);
+  border-radius: 15px;
+  border: 2px solid #19140e;
+  float: left;
+}
+
+.byPic {
+  float: left;
+}
+
+.cafePic {
+  float: left;
+  border: 2px solid #19140e;
+  border-radius: 15px;
+}
+
+.reviewsBox {
+  background-color: rgb(61, 49, 36, 0.65);
+  float: left;
+  border-radius: 15px;
+  border: 2px solid #19140e;
+}
+
+.reviewsBox h3 {
+  text-align: center;
+}
+
+.footerBox {
+  border: 2px solid #19140e;
+  float: left;
+  /* Prettier was throwing us errors because of the main in Order.html, so we repasted the styling here to keep it. */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: auto;
+  color: #f0cf90;
+}
+
+.footerText {
+  float: left;
+
+  background-color: #3d3124;
+}
+
+.footerSocials {
+  float: left;
+  background-color: #3d3124;
+}
+
+footer a:link,
+footer a:visited {
+  color: #f0cf90;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: none;
+  background-color: #f0cf90;
+  color: #3d3124;
+}
